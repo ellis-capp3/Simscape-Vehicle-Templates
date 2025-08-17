@@ -15,6 +15,14 @@ function Vehicle = sm_car_vehcfg_setDrv(Vehicle,drv_opt)
 VDatabase = evalin('base','VDatabase');
 
 switch drv_opt
+    case 'OUR_driveline'
+        % OUR version of driveline, matches default FSAE preset but
+        % uses rear wheel drive with diff
+        instanceDriveline = 'Axle2_A2_A2Diff_default';
+
+        instanceDiffA2 = 'Gear1DShafts1D_Sedan_HambaLG_r';
+        instanceDrShA2     = 'Shaft1D_default';
+    
     case 'f1Dr1D_SHL'
         % Front: 1D shafts
         % Rear:  1D shafts

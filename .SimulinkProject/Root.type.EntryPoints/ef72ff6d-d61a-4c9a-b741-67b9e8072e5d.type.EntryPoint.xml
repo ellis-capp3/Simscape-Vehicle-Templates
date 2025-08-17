@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Info File="custom_startup.m" GroupUUID="" Icon="" Name="custom_startup" Type="StartUp" Visible="0">
+    <Extension Name="StartUpPrev" Value="d256561e-2752-40ca-b25a-288d69c8cc40"/>
+</Info>
